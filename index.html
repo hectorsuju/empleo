@@ -21,6 +21,13 @@ ul{list-style:none;margin:0;padding:0}
 .co li{padding:.2rem 0}
 a{color:var(--acc)}
 .empty{padding:1.2rem;border:1px dashed var(--line);border-radius:.7rem;color:var(--muted)}
+.pub{margin-top:2.5rem}
+.pub h2{font-size:1.25rem;margin:0 0 .3rem}
+.pub h3{font-size:1rem;margin:1.4rem 0 .5rem}
+.pub h4{font-size:1rem;margin:0 0 .3rem}
+.pub .co{margin-bottom:.6rem}
+.pub p{margin:.3rem 0}
+.pub a{margin-right:.9rem}
 details{margin-top:2rem}
 summary{cursor:pointer;color:var(--acc)}
 details p{margin:.8rem 0 .3rem;font-weight:600}
@@ -33,6 +40,43 @@ details a{display:inline-block;margin-right:.9rem}
   <p class="muted" id="st">Cargando…</p>
   <input id="q" type="search" placeholder="Buscar empresa o puesto" aria-label="Buscar">
   <ul id="list"></ul>
+  <section class="pub" aria-labelledby="pub-t">
+    <h2 id="pub-t">Empleo público cerca de L'Hospitalet</h2>
+    <p class="muted">Revisado el 3 de diciembre de 2026. Las fechas pueden cambiar: confirma siempre en las bases oficiales antes de presentar la instancia.</p>
+
+    <h3>Abierta ahora</h3>
+    <div class="co">
+      <h4><a href="https://cido.diba.cat/oposicions/22208830" target="_blank" rel="noopener">Técnico/a medio de comunicación · Ayuntamiento de El Prat</a></h4>
+      <p>2 plazas fijas, concurso-oposición, grupo A2. Cierra el <b>9 de diciembre de 2026</b>. Pide diplomatura o grado en comunicación, periodismo, relaciones públicas o filología, y catalán C1. No es una plaza de diseño: solo encaja si tienes esa titulación.</p>
+      <p><a href="https://elprat.convoca.online/processDetail.html?id=73d60624-d289-4b3d-2f0b-08dee2395181&amp;type=0" target="_blank" rel="noopener">Presentar solicitud</a> <a href="http://bop.diba.cat/anunci/3970611" target="_blank" rel="noopener">Bases y temario</a></p>
+    </div>
+
+    <h3>Próxima o sin plazo confirmado</h3>
+    <div class="co">
+      <h4><a href="https://redopositor.com/oposiciones/convocatoria/1-placa-de-tecnic-auxiliar-dissenyador-grafic-de-la-seccio-de-comunica--9ccc6419/" target="_blank" rel="noopener">Técnico/a auxiliar diseñador gráfico · Ayuntamiento de Castelldefels</a></h4>
+      <p>1 plaza, acceso libre, Sección de Comunicación e Imagen. Anunciada el 26 de noviembre de 2026, pero el plazo de instancias aún no figura como abierto. Es el puesto de diseño gráfico más claro de la zona; conviene vigilar su ficha en CIDO.</p>
+    </div>
+    <div class="co">
+      <h4>Técnico/a especialista en diseño gráfico · Área Metropolitana de Barcelona</h4>
+      <p>1 plaza, grupo C1, concurso de méritos. Bases en el BOP del 1 de julio de 2026 y plazo pendiente del anuncio en el BOE. Probablemente ya esté cerrada: no he podido confirmarlo. <a href="https://bop.diba.cat/anuncio/descargar-pdf/3964191" target="_blank" rel="noopener">Ver bases</a></p>
+    </div>
+    <div class="co">
+      <h4>Técnico/a de comunicación · Sant Boi de Llobregat y Corbera de Llobregat</h4>
+      <p>Aparecen en Convocat.cat sin fecha límite visible. No he podido abrir las fichas, así que no sé si siguen abiertas. <a href="https://convocat.cat/comarca/baix-llobregat/" target="_blank" rel="noopener">Ver el listado del Baix Llobregat</a></p>
+    </div>
+
+    <h3>Lo que no he encontrado</h3>
+    <p class="muted">No hay ninguna plaza de UX/UI ni de impresión abierta en la zona. En Sant Joan Despí, Cornellà y Viladecans no consta ninguna de diseño o comunicación. Las webs de L'Hospitalet y Molins de Rei no se dejaron leer, así que no puedo asegurar que no haya nada: míralas en los enlaces de abajo.</p>
+
+    <h3>Dónde mirar cada semana</h3>
+    <p>
+      <a href="https://convocat.cat/comarca/baix-llobregat/" target="_blank" rel="noopener">Convocat.cat Baix Llobregat</a>
+      <a href="https://cido.diba.cat/oposicions" target="_blank" rel="noopener">CIDO (Diputació)</a>
+      <a href="https://seu-e.cat/ca/web/hospitaletdellobregat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal" target="_blank" rel="noopener">L'Hospitalet</a>
+      <a href="https://www.cornella.cat/es/tramites/oferta-publica" target="_blank" rel="noopener">Cornellà</a>
+      <a href="https://molinsderei.cat/treball/" target="_blank" rel="noopener">Molins de Rei</a>
+    </p>
+  </section>
   <details>
     <summary>Buscar directamente en LinkedIn, Indeed e InfoJobs</summary>
     <div id="links"></div>
@@ -48,9 +92,9 @@ function links(){
   var g=$("links");g.textContent="";
   (DATA.roles||ROLES).forEach(function(r){
     var p=document.createElement("p");p.textContent=r;g.appendChild(p);
-    [["LinkedIn","https://www.linkedin.com/jobs/search/?keywords="+e(r)+"&location="+e("Barcelona, Catalonia, Spain")+"&f_TPR=r86400&sortBy=DD"],
-     ["Indeed","https://es.indeed.com/jobs?q="+e(r)+"&l=Barcelona&fromage=1&sort=date"],
-     ["InfoJobs","https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword="+e(r)+"&provinceIds=9&sortBy=PUBLICATION_DATE"]
+    [["LinkedIn (última hora)","https://www.linkedin.com/jobs/search/?keywords="+e(r)+"&location="+e("Barcelona, Catalonia, Spain")+"&f_TPR=r3600&sortBy=DD"],
+     ["Indeed (24 h)","https://es.indeed.com/jobs?q="+e(r)+"&l=Barcelona&fromage=1&sort=date"],
+     ["InfoJobs (más recientes)","https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword="+e(r)+"&provinceIds=9&sortBy=PUBLICATION_DATE"]
     ].forEach(function(l){var a=document.createElement("a");a.href=l[1];a.textContent=l[0];a.target="_blank";a.rel="noopener";g.appendChild(a)});
   });
 }
