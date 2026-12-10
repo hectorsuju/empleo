@@ -58,10 +58,16 @@ function deadlineOf(text) {
 export function parse(xml, now = new Date()) {
   const ads = xml.match(/<ad>[\s\S]*?<\/ad>/g) || [];
   const out = [];
+  const stats = { total: ads.length, entity: 0, province: 0, sampleCompanies: {} };
   for (const ad of ads) {
     const company = tag(ad, "company");
     const region = tag(ad, "region");
+    if (/ajuntament|consell|diputaci|[àa]rea metropolitana|mancomunitat/i.test(company)) {
+      stats.entity++;
+      stats.sampleCompanies[company] = (stats.sampleCompanies[company] || 0) + 1;
+    }
     if (!ENTITY.test(company) || !PROVINCE.test(region)) continue;
+    stats.province++;
     const title = tag(ad, "title");
     const text = [title, tag(ad, "content"), tag(ad, "requirements"), tag(ad, "experience"), tag(ad, "studies")].join(" ");
     const lvl = catalanLevel(text);
@@ -80,6 +86,7 @@ export function parse(xml, now = new Date()) {
       salaryMin: cat ? cat.min : null, salaryMax: cat ? cat.max : null,
     });
   }
+  out.stats = stats;
   out.sort((a, b) => (b.salaryMax ?? -1) - (a.salaryMax ?? -1) || (b.published || "").localeCompare(a.published || ""));
   return out;
 }
@@ -92,7 +99,7 @@ async function main() {
         return r.text();
       });
   const offers = parse(xml);
-  await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), source: FEED, offers }, null, 1));
+  await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), source: FEED, stats: offers.stats, offers }, null, 1));
   console.log(`${offers.length} ofertas guardadas`);
 }
 
