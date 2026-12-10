@@ -35,6 +35,7 @@ export function parse(json, now = new Date()) {
   for (const r of rows) {
     const ambit = clean(r.ambit);
     stats.ambits[ambit] = (stats.ambits[ambit] || 0) + 1;
+    if (!/Municipis prov[ií]ncia de Barcelona|[ÀA]rea Metropolitana|Diputaci[óo] de Barcelona|Consell Comarcal d.{0,3}(l')?(Alt Pened|Baix Llobregat|Anoia|Bag|Berguedà|Garraf|Maresme|Osona|Vall[èe]s|Moian)/i.test(ambit + " " + clean(r.institucioDesenvolupat))) continue;
     const title = clean(r.titol);
     const text = [title, r.altresRequisits, r.titulacioRequerida, r.observacions, r.observacionsTermini].map(clean).join(" ");
     const lvl = catalanLevel(text);
