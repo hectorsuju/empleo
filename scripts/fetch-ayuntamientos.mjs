@@ -36,7 +36,7 @@ export function parse(json, now = new Date()) {
     const ambit = clean(r.ambit);
     stats.ambits[ambit] = (stats.ambits[ambit] || 0) + 1;
     const title = clean(r.titol);
-    const text = [title, r.altresRequisitis, r.titulacioRequerida, r.observacionsTermini].map(clean).join(" ");
+    const text = [title, r.altresRequisits, r.titulacioRequerida, r.observacions, r.observacionsTermini].map(clean).join(" ");
     const lvl = catalanLevel(text);
     if (lvl < 2 || lvl > 4) continue;
     stats.catalan++;
