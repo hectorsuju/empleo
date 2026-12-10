@@ -1,5 +1,19 @@
 {
- "updated": null,
+ "updated": "2026-12-10T21:27:40.470Z",
  "source": "https://feinaactiva.gencat.cat/api/offers/offers-xml",
- "offers": []
+ "offers": [
+  {
+   "id": "FA92329713",
+   "title": "XÒFERS GESTIÓ DE RESIDUS AMB CARNET C",
+   "company": "AJUNTAMENT DE LLIÇÀ D' AMUNT",
+   "city": "LLIÇÀ D'AMUNT",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329713",
+   "published": "2026-11-26",
+   "deadline": null,
+   "catalan": "A2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  }
+ ]
 }
