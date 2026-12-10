@@ -180,6 +180,10 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem;color:var(--muted)
       <p>En tu perfil de la bolsa figura "Nivell B", que equivale al nivel intermedio B2. Para presentarte necesitarás el certificado o su reconocimiento por haber estudiado en Cataluña.</p>
     </div>
 
+    <h3>Abiertas ahora</h3>
+    <p class="muted" id="ay-st">Cargando…</p>
+    <div id="ay"></div>
+
     <h3>Bolsa de trabajo de L'Hospitalet</h3>
     <div class="co">
       <h4>Ninguna bolsa de diseño gráfico, publicidad o imagen</h4>
@@ -312,6 +316,26 @@ function load(){
     links();render();
   }).catch(function(){$("st").textContent="No se pudo cargar jobs.json.";links()});
 }
+/* Ayuntamientos con B2: lo genera la Action a partir del feed de Feina Activa */
+function ayuntamientos(){
+  var box=$("ay"),st=$("ay-st");
+  fetch("ayuntamientos.json?t="+Date.now()).then(function(r){return r.json()}).then(function(d){
+    box.textContent="";
+    var o=d.offers||[];
+    st.textContent=d.updated?(o.length?"Actualizado el "+new Date(d.updated).toLocaleDateString("es-ES")+". Ordenadas de mayor a menor sueldo habitual del tipo de plaza.":"Actualizado el "+new Date(d.updated).toLocaleDateString("es-ES")+". Ahora mismo no hay ninguna que cumpla los filtros."):"Aún no se ha ejecutado la búsqueda automática (se actualiza cada día).";
+    var cat="";
+    o.slice(0,60).forEach(function(x){
+      if(x.category!==cat){cat=x.category;var h=document.createElement("h4");h.textContent=cat+(x.salaryMin?" · unos "+x.salaryMin.toLocaleString("es-ES")+"–"+x.salaryMax.toLocaleString("es-ES")+" € brutos al año":"");h.style.margin="1rem 0 .4rem";box.appendChild(h)}
+      var c=document.createElement("div");c.className="co";
+      var a=document.createElement("a");a.href=x.url;a.target="_blank";a.rel="noopener";a.textContent=x.title;
+      var p=document.createElement("p");p.appendChild(a);
+      var m=document.createElement("p");m.className="muted";
+      m.textContent=[x.company,x.city,"Catalán "+x.catalan,x.deadline?"Plazo hasta el "+new Date(x.deadline).toLocaleDateString("es-ES"):"Plazo no indicado"].filter(Boolean).join(" · ");
+      c.appendChild(p);c.appendChild(m);box.appendChild(c);
+    });
+  }).catch(function(){st.textContent="No se pudo cargar ayuntamientos.json."});
+}
+ayuntamientos();
 $("q").addEventListener("input",render);
 show(location.hash.slice(1));
 load();setInterval(load,9e5);
