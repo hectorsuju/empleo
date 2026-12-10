@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-10T21:27:40.470Z",
+ "updated": "2026-12-10T21:28:54.857Z",
  "source": "https://feinaactiva.gencat.cat/api/offers/offers-xml",
+ "stats": {
+  "total": 4712,
+  "entity": 47,
+  "province": 20,
+  "sampleCompanies": {
+   "Ajuntament de Palafrugell - IPEP": 17,
+   "Ajuntament de l'Hospitalet de Llobregat": 1,
+   "Consell Comarcal del Pla de l'Estany": 6,
+   "AJUNTAMENT DE RUBI": 14,
+   "Ajuntament de Martorell": 1,
+   "AJUNTAMENT DE LLIÇÀ D' AMUNT": 3,
+   "AJUNTAMENT": 1,
+   "Consell Comarcal": 1,
+   "Ajuntament de Sant Feliu de Guíxols": 1,
+   "Ajuntament de Tàrrega": 1,
+   "AJUNTAMENT DE MÓRA D'EBRE": 1
+  }
+ },
  "offers": [
   {
    "id": "FA92329713",
