@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T21:33:50.358Z",
+ "updated": "2026-12-11T22:00:51.343Z",
  "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
  "stats": {
-  "total": 1860,
+  "total": 1733,
   "sampleKeys": [
    "id",
    "institucioDesenvolupat",
@@ -44,36 +44,21 @@
    "maxDataPublicacioDocument"
   ],
   "ambits": {
-   "Altres entitats públiques": 628,
-   "Municipis província de Barcelona i ens adscrits": 382,
-   "Municipis província de Lleida i ens adscrits": 39,
-   "Diputacions i els seus ens adscrits": 50,
-   "Administració autonòmica": 431,
-   "Municipis província de Tarragona i ens adscrits": 102,
-   "Municipis província de Girona i ens adscrits": 59,
-   "Consells comarcals i els seus ens adscrits": 81,
-   "Cossos de l'Administració de l'Estat": 80,
+   "Altres entitats públiques": 585,
+   "Municipis província de Barcelona i ens adscrits": 373,
+   "Municipis província de Lleida i ens adscrits": 37,
+   "Diputacions i els seus ens adscrits": 33,
+   "Administració autonòmica": 381,
+   "Municipis província de Tarragona i ens adscrits": 100,
+   "Municipis província de Girona i ens adscrits": 58,
+   "Consells comarcals i els seus ens adscrits": 80,
+   "Cossos de l'Administració de l'Estat": 78,
    "General": 8
   },
-  "catalan": 67,
-  "reachable": 55
+  "catalan": 60,
+  "reachable": 52
  },
  "offers": [
-  {
-   "id": "22579994",
-   "title": "6 places d'Agent de la Policia Local",
-   "company": "Ajuntament de Martorell",
-   "group": "C1 - Batxillerat, FP 2n grau, cicles formatius grau superior",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22579994",
-   "borsa": true,
-   "deadline": "2026-12-10",
-   "catalan": "B2",
-   "category": "Agente de Policía Local (C1)",
-   "salaryMin": 24000,
-   "salaryMax": 30000
-  },
   {
    "id": "22506934",
    "title": "1 plaça d'Agent de Policia Local",
@@ -523,36 +508,6 @@
    "category": "Subalterno, conserje y servicios (AP)",
    "salaryMin": 20164,
    "salaryMax": 22720
-  },
-  {
-   "id": "22473132",
-   "title": "1 plaça d'Auxiliar de manteniment per a la Residència d'avis l'Atzavara",
-   "company": "Ajuntament de Sant Joan de Vilatorrada",
-   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22473132",
-   "borsa": true,
-   "deadline": "2026-12-10",
-   "catalan": "B2",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
-  },
-  {
-   "id": "22481739",
-   "title": "Borsa de treball de places d'Intèrpret musical (piano, guitarra i percussió)",
-   "company": "Diputació de Barcelona - Institut del Teatre",
-   "group": "C1 - Batxillerat, FP 2n grau, cicles formatius grau superior",
-   "city": "",
-   "published": "2026-12-01",
-   "url": "https://cido.diba.cat/oposicions/22481739",
-   "borsa": true,
-   "deadline": "2026-12-10",
-   "catalan": "B2",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
   },
   {
    "id": "22530867",
