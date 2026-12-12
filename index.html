@@ -115,6 +115,10 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem;color:var(--muted)
 
     <h2>Buscar en LinkedIn, Indeed e InfoJobs</h2>
     <p class="muted">LinkedIn e Indeed no permiten leer sus ofertas automáticamente. Cada botón abre la búsqueda ya filtrada por Barcelona: LinkedIn, la última hora; Indeed, las últimas 24 horas; InfoJobs, las más recientes.</p>
+    <h3>Tus alertas de LinkedIn</h3>
+    <p class="muted">Copiadas de tus alertas actuales (12 de diciembre). Cada botón abre esa misma búsqueda ahora, sin esperar al correo.</p>
+    <div id="li-alerts"></div>
+    <h3>Otros puestos</h3>
     <div id="links"></div>
   </div>
 
@@ -271,6 +275,24 @@ function bar(){
 }
 window.addEventListener("scroll",bar,{passive:true});
 
+/* Alertas de LinkedIn (copiadas de la cuenta) */
+function liAlerts(){
+  var g=$("li-alerts");g.textContent="";
+  var loc="&location="+e("Barcelona, Catalonia, Spain");
+  var q1=["Diseñador de experiencias de usuario","Diseñador gráfico","Especialista en sistema de diseño","Director de arte","Diseñador de páginas web","UX/UI Designer","Visual Designer","Product Designer"].map(function(x){return '"'+x+'"'}).join(" OR ");
+  var A=[
+    ["Diseño UX, gráfico, arte y producto · jornada completa · presencial, híbrido o remoto · Barcelona","https://www.linkedin.com/jobs/search/?keywords="+e(q1)+loc+"&f_JT=F&sortBy=DD"],
+    ["ux ui graphic visual product web designer diseñador experience barcelona · últimas 24 h · radio 25 millas","https://www.linkedin.com/jobs/search/?keywords="+e("ux ui graphic visual product web designer diseñador experience barcelona")+loc+"&distance=25&f_TPR=r86400&sortBy=DD"]
+  ];
+  A.forEach(function(x){
+    var row=document.createElement("div");row.className="role";
+    var b=document.createElement("b");b.textContent=x[0];row.appendChild(b);
+    var bt=document.createElement("div");bt.className="btns";
+    var a=document.createElement("a");a.className="btn pri";a.href=x[1];a.textContent="LinkedIn";a.target="_blank";a.rel="noopener";
+    bt.appendChild(a);row.appendChild(bt);g.appendChild(row);
+  });
+}
+
 /* Búsquedas directas */
 function links(){
   var g=$("links");g.textContent="";
@@ -313,7 +335,7 @@ function render(){
 function load(){
   fetch("jobs.json?t="+Date.now()).then(function(r){return r.json()}).then(function(d){
     DATA=d;$("st").textContent=d.updated?"Ofertas actualizadas el "+new Date(d.updated).toLocaleString("es-ES"):"Sin datos todavía.";
-    links();render();
+    liAlerts();links();render();
   }).catch(function(){$("st").textContent="No se pudo cargar jobs.json.";links()});
 }
 /* Ayuntamientos con B2: lo genera la Action a partir del feed de Feina Activa */
