@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T19:58:45.836Z",
+ "updated": "2026-12-14T22:46:19.855Z",
  "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
  "stats": {
-  "total": 1733,
+  "total": 1826,
   "sampleKeys": [
    "id",
    "institucioDesenvolupat",
@@ -44,21 +44,36 @@
    "maxDataPublicacioDocument"
   ],
   "ambits": {
-   "Altres entitats públiques": 585,
-   "Municipis província de Barcelona i ens adscrits": 373,
-   "Municipis província de Lleida i ens adscrits": 37,
-   "Diputacions i els seus ens adscrits": 33,
-   "Administració autonòmica": 381,
-   "Municipis província de Tarragona i ens adscrits": 100,
-   "Municipis província de Girona i ens adscrits": 58,
-   "Consells comarcals i els seus ens adscrits": 80,
-   "Cossos de l'Administració de l'Estat": 78,
+   "Altres entitats públiques": 609,
+   "Municipis província de Barcelona i ens adscrits": 388,
+   "Municipis província de Lleida i ens adscrits": 44,
+   "Diputacions i els seus ens adscrits": 37,
+   "Administració autonòmica": 405,
+   "Municipis província de Tarragona i ens adscrits": 111,
+   "Municipis província de Girona i ens adscrits": 62,
+   "Consells comarcals i els seus ens adscrits": 83,
+   "Cossos de l'Administració de l'Estat": 79,
    "General": 8
   },
-  "catalan": 60,
-  "reachable": 52
+  "catalan": 63,
+  "reachable": 55
  },
  "offers": [
+  {
+   "id": "22640243",
+   "title": "Borsa de treball de places de Tècnic auxiliar d'atenció a la dependència",
+   "company": "Diputació de Barcelona",
+   "group": "C1 - Batxillerat, FP 2n grau, cicles formatius grau superior",
+   "city": "",
+   "published": "2026-12-14",
+   "url": "https://cido.diba.cat/oposicions/22640243",
+   "borsa": true,
+   "deadline": null,
+   "catalan": "B1",
+   "category": "Administrativo / técnico auxiliar (C1)",
+   "salaryMin": 24499,
+   "salaryMax": 31588
+  },
   {
    "id": "22506934",
    "title": "1 plaça d'Agent de Policia Local",
@@ -158,7 +173,7 @@
    "published": null,
    "url": "https://cido.diba.cat/oposicions/18614960",
    "borsa": true,
-   "deadline": null,
+   "deadline": "2027-01-14",
    "catalan": "B2",
    "category": "Agente de Policía Local (C1)",
    "salaryMin": 24000,
@@ -370,6 +385,21 @@
    "borsa": true,
    "deadline": null,
    "catalan": "A2",
+   "category": "Subalterno, conserje y servicios (AP)",
+   "salaryMin": 20164,
+   "salaryMax": 22720
+  },
+  {
+   "id": "18743642",
+   "title": "2 places de Peó-conserge",
+   "company": "Ajuntament de Sant Celoni",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/18743642",
+   "borsa": false,
+   "deadline": null,
+   "catalan": "B1",
    "category": "Subalterno, conserje y servicios (AP)",
    "salaryMin": 20164,
    "salaryMax": 22720
@@ -660,6 +690,36 @@
    "salaryMax": null
   },
   {
+   "id": "22629069",
+   "title": "Borsa de treball de places d'Oficial 1a paleta",
+   "company": "Ajuntament de Ripollet",
+   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22629069",
+   "borsa": true,
+   "deadline": "2027-01-14",
+   "catalan": "A2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
+   "id": "22646346",
+   "title": "Borsa de treball de places de Treballador familiar",
+   "company": "Ajuntament de Manlleu",
+   "group": "",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22646346",
+   "borsa": false,
+   "deadline": "2027-01-14",
+   "catalan": "B2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
    "id": "13039959",
    "title": "1 plaça d'Oficial tècnic",
    "company": "Ajuntament de Terrassa",
@@ -760,21 +820,6 @@
    "borsa": false,
    "deadline": null,
    "catalan": "B2",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
-  },
-  {
-   "id": "22629069",
-   "title": "Borsa de treball de places d'Oficial 1a paleta",
-   "company": "Ajuntament de Ripollet",
-   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22629069",
-   "borsa": true,
-   "deadline": null,
-   "catalan": "A2",
    "category": "Otras",
    "salaryMin": null,
    "salaryMax": null
