@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T22:46:19.855Z",
+ "updated": "2026-12-16T01:16:09.824Z",
  "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
  "stats": {
-  "total": 1826,
+  "total": 1734,
   "sampleKeys": [
    "id",
    "institucioDesenvolupat",
@@ -44,19 +44,19 @@
    "maxDataPublicacioDocument"
   ],
   "ambits": {
-   "Altres entitats públiques": 609,
-   "Municipis província de Barcelona i ens adscrits": 388,
-   "Municipis província de Lleida i ens adscrits": 44,
-   "Diputacions i els seus ens adscrits": 37,
-   "Administració autonòmica": 405,
-   "Municipis província de Tarragona i ens adscrits": 111,
-   "Municipis província de Girona i ens adscrits": 62,
-   "Consells comarcals i els seus ens adscrits": 83,
-   "Cossos de l'Administració de l'Estat": 79,
+   "Altres entitats públiques": 621,
+   "Municipis província de Barcelona i ens adscrits": 393,
+   "Municipis província de Lleida i ens adscrits": 46,
+   "Diputacions i els seus ens adscrits": 39,
+   "Administració autonòmica": 300,
+   "Municipis província de Tarragona i ens adscrits": 101,
+   "Municipis província de Girona i ens adscrits": 60,
+   "Consells comarcals i els seus ens adscrits": 86,
+   "Cossos de l'Administració de l'Estat": 80,
    "General": 8
   },
-  "catalan": 63,
-  "reachable": 55
+  "catalan": 68,
+  "reachable": 59
  },
  "offers": [
   {
@@ -277,6 +277,21 @@
    "city": "",
    "published": null,
    "url": "https://cido.diba.cat/oposicions/22632969",
+   "borsa": true,
+   "deadline": "2026-12-24",
+   "catalan": "A2",
+   "category": "Subalterno, conserje y servicios (AP)",
+   "salaryMin": 20164,
+   "salaryMax": 22720
+  },
+  {
+   "id": "22656134",
+   "title": "Borsa de treball de places d'Operari de neteja",
+   "company": "Ajuntament de Cervelló",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22656134",
    "borsa": true,
    "deadline": "2026-12-24",
    "catalan": "A2",
@@ -510,6 +525,36 @@
    "salaryMax": 22720
   },
   {
+   "id": "22653886",
+   "title": "Borsa de treball de places d'Operari de brigada",
+   "company": "Ajuntament de Teià",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22653886",
+   "borsa": true,
+   "deadline": null,
+   "catalan": "A2",
+   "category": "Subalterno, conserje y servicios (AP)",
+   "salaryMin": 20164,
+   "salaryMax": 22720
+  },
+  {
+   "id": "22653671",
+   "title": "Borsa de treball de places d'Operari de serveis",
+   "company": "Diputació de Barcelona",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": "2026-12-16",
+   "url": "https://cido.diba.cat/oposicions/22653671",
+   "borsa": true,
+   "deadline": null,
+   "catalan": "A2",
+   "category": "Subalterno, conserje y servicios (AP)",
+   "salaryMin": 20164,
+   "salaryMax": 22720
+  },
+  {
    "id": "18465905",
    "title": "Borsa de treball de places d'Operari de neteja d'instal·lacions municipals",
    "company": "Ajuntament de les Masies de Voltregà",
@@ -538,21 +583,6 @@
    "category": "Subalterno, conserje y servicios (AP)",
    "salaryMin": 20164,
    "salaryMax": 22720
-  },
-  {
-   "id": "22530867",
-   "title": "1 plaça de Tècnic en manteniment elèctric",
-   "company": "Depuradores d'Osona, SL",
-   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22530867",
-   "borsa": false,
-   "deadline": "2026-12-15",
-   "catalan": "B2",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
   },
   {
    "id": "22561327",
@@ -595,6 +625,21 @@
    "borsa": true,
    "deadline": "2026-12-23",
    "catalan": "B2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
+   "id": "22656118",
+   "title": "1 plaça de Conductor de grua",
+   "company": "Ajuntament de Badalona - Ens de Gestió Urbanística, SA (ENGESTUR, SA)",
+   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22656118",
+   "borsa": false,
+   "deadline": "2026-12-24",
+   "catalan": "B1",
    "category": "Otras",
    "salaryMin": null,
    "salaryMax": null
@@ -712,7 +757,7 @@
    "city": "",
    "published": null,
    "url": "https://cido.diba.cat/oposicions/22646346",
-   "borsa": false,
+   "borsa": true,
    "deadline": "2027-01-14",
    "catalan": "B2",
    "category": "Otras",
