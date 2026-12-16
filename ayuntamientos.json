@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T01:16:09.824Z",
+ "updated": "2026-12-16T16:00:41.968Z",
  "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
  "stats": {
-  "total": 1734,
+  "total": 1739,
   "sampleKeys": [
    "id",
    "institucioDesenvolupat",
@@ -44,19 +44,19 @@
    "maxDataPublicacioDocument"
   ],
   "ambits": {
-   "Altres entitats públiques": 621,
-   "Municipis província de Barcelona i ens adscrits": 393,
+   "Altres entitats públiques": 629,
+   "Municipis província de Barcelona i ens adscrits": 386,
    "Municipis província de Lleida i ens adscrits": 46,
-   "Diputacions i els seus ens adscrits": 39,
-   "Administració autonòmica": 300,
-   "Municipis província de Tarragona i ens adscrits": 101,
-   "Municipis província de Girona i ens adscrits": 60,
-   "Consells comarcals i els seus ens adscrits": 86,
-   "Cossos de l'Administració de l'Estat": 80,
+   "Diputacions i els seus ens adscrits": 31,
+   "Municipis província de Tarragona i ens adscrits": 104,
+   "Municipis província de Girona i ens adscrits": 56,
+   "Consells comarcals i els seus ens adscrits": 81,
+   "Cossos de l'Administració de l'Estat": 79,
+   "Administració autonòmica": 319,
    "General": 8
   },
-  "catalan": 68,
-  "reachable": 59
+  "catalan": 67,
+  "reachable": 58
  },
  "offers": [
   {
@@ -188,7 +188,7 @@
    "published": null,
    "url": "https://cido.diba.cat/oposicions/22587185",
    "borsa": true,
-   "deadline": null,
+   "deadline": "2027-01-18",
    "catalan": "B2",
    "category": "Agente de Policía Local (C1)",
    "salaryMin": 24000,
@@ -753,7 +753,7 @@
    "id": "22646346",
    "title": "Borsa de treball de places de Treballador familiar",
    "company": "Ajuntament de Manlleu",
-   "group": "",
+   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
    "city": "",
    "published": null,
    "url": "https://cido.diba.cat/oposicions/22646346",
