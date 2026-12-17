@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T16:00:41.968Z",
+ "updated": "2026-12-17T11:43:34.556Z",
  "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
  "stats": {
-  "total": 1739,
+  "total": 1759,
   "sampleKeys": [
    "id",
    "institucioDesenvolupat",
@@ -44,19 +44,19 @@
    "maxDataPublicacioDocument"
   ],
   "ambits": {
-   "Altres entitats públiques": 629,
-   "Municipis província de Barcelona i ens adscrits": 386,
-   "Municipis província de Lleida i ens adscrits": 46,
-   "Diputacions i els seus ens adscrits": 31,
-   "Municipis província de Tarragona i ens adscrits": 104,
-   "Municipis província de Girona i ens adscrits": 56,
-   "Consells comarcals i els seus ens adscrits": 81,
-   "Cossos de l'Administració de l'Estat": 79,
-   "Administració autonòmica": 319,
+   "Altres entitats públiques": 612,
+   "Municipis província de Barcelona i ens adscrits": 393,
+   "Municipis província de Lleida i ens adscrits": 47,
+   "Diputacions i els seus ens adscrits": 30,
+   "Municipis província de Tarragona i ens adscrits": 102,
+   "Municipis província de Girona i ens adscrits": 55,
+   "Consells comarcals i els seus ens adscrits": 73,
+   "Administració autonòmica": 363,
+   "Cossos de l'Administració de l'Estat": 76,
    "General": 8
   },
-  "catalan": 67,
-  "reachable": 58
+  "catalan": 70,
+  "reachable": 57
  },
  "offers": [
   {
@@ -73,21 +73,6 @@
    "category": "Administrativo / técnico auxiliar (C1)",
    "salaryMin": 24499,
    "salaryMax": 31588
-  },
-  {
-   "id": "22506934",
-   "title": "1 plaça d'Agent de Policia Local",
-   "company": "Ajuntament de Súria",
-   "group": "C1 - Batxillerat, FP 2n grau, cicles formatius grau superior",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22506934",
-   "borsa": true,
-   "deadline": "2026-12-16",
-   "catalan": "B2",
-   "category": "Agente de Policía Local (C1)",
-   "salaryMin": 24000,
-   "salaryMax": 30000
   },
   {
    "id": "22113581",
@@ -765,6 +750,21 @@
    "salaryMax": null
   },
   {
+   "id": "21716269",
+   "title": "1 plaça de Conductor de grua",
+   "company": "Ajuntament de Sitges",
+   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/21716269",
+   "borsa": true,
+   "deadline": "2027-01-19",
+   "catalan": "A2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
    "id": "13039959",
    "title": "1 plaça d'Oficial tècnic",
    "company": "Ajuntament de Terrassa",
@@ -835,21 +835,6 @@
    "borsa": true,
    "deadline": null,
    "catalan": "B2",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
-  },
-  {
-   "id": "21716269",
-   "title": "1 plaça de Conductor de grua",
-   "company": "Ajuntament de Sitges",
-   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/21716269",
-   "borsa": true,
-   "deadline": null,
-   "catalan": "A2",
    "category": "Otras",
    "salaryMin": null,
    "salaryMax": null
