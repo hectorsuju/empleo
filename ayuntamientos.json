@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T11:43:34.556Z",
+ "updated": "2026-12-18T11:23:53.381Z",
  "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
  "stats": {
-  "total": 1759,
+  "total": 1797,
   "sampleKeys": [
    "id",
    "institucioDesenvolupat",
@@ -44,19 +44,19 @@
    "maxDataPublicacioDocument"
   ],
   "ambits": {
-   "Altres entitats públiques": 612,
-   "Municipis província de Barcelona i ens adscrits": 393,
-   "Municipis província de Lleida i ens adscrits": 47,
+   "Altres entitats públiques": 608,
+   "Municipis província de Barcelona i ens adscrits": 372,
+   "Municipis província de Lleida i ens adscrits": 46,
    "Diputacions i els seus ens adscrits": 30,
-   "Municipis província de Tarragona i ens adscrits": 102,
-   "Municipis província de Girona i ens adscrits": 55,
-   "Consells comarcals i els seus ens adscrits": 73,
-   "Administració autonòmica": 363,
-   "Cossos de l'Administració de l'Estat": 76,
+   "Municipis província de Tarragona i ens adscrits": 105,
+   "Municipis província de Girona i ens adscrits": 57,
+   "Consells comarcals i els seus ens adscrits": 69,
+   "Administració autonòmica": 410,
+   "Cossos de l'Administració de l'Estat": 92,
    "General": 8
   },
-  "catalan": 70,
-  "reachable": 57
+  "catalan": 69,
+  "reachable": 56
  },
  "offers": [
   {
@@ -178,51 +178,6 @@
    "category": "Agente de Policía Local (C1)",
    "salaryMin": 24000,
    "salaryMax": 30000
-  },
-  {
-   "id": "22521853",
-   "title": "Borsa de treball de places de Personal d'oficis, cementiri, peó, subaltern i similars (ampliació)",
-   "company": "Ajuntament de Castelldefels",
-   "group": "Agrupacions professionals",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22521853",
-   "borsa": true,
-   "deadline": "2026-12-17",
-   "catalan": "B2",
-   "category": "Subalterno, conserje y servicios (AP)",
-   "salaryMin": 20164,
-   "salaryMax": 22720
-  },
-  {
-   "id": "22563542",
-   "title": "Borsa de treball de places d'Operari de serveis múltiples",
-   "company": "Ajuntament de Sant Esteve de Palautordera",
-   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22563542",
-   "borsa": true,
-   "deadline": "2026-12-17",
-   "catalan": "B1",
-   "category": "Subalterno, conserje y servicios (AP)",
-   "salaryMin": 20164,
-   "salaryMax": 22720
-  },
-  {
-   "id": "22594747",
-   "title": "Borsa de treball de places d'Operari de manteniment",
-   "company": "Ajuntament de Molins de Rei",
-   "group": "Agrupacions professionals",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22594747",
-   "borsa": true,
-   "deadline": "2026-12-17",
-   "catalan": "A2",
-   "category": "Subalterno, conserje y servicios (AP)",
-   "salaryMin": 20164,
-   "salaryMax": 22720
   },
   {
    "id": "22561340",
@@ -705,6 +660,21 @@
    "salaryMax": null
   },
   {
+   "id": "22673592",
+   "title": "2 places d'Oficial 1a fuster",
+   "company": "Ajuntament de Vilanova i la Geltrú",
+   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22673592",
+   "borsa": true,
+   "deadline": "2027-01-07",
+   "catalan": "B2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
    "id": "22628902",
    "title": "Borsa de treball de places de Treballador familiar (SAIAR)",
    "company": "Ajuntament de Prats de Lluçanès",
@@ -759,6 +729,21 @@
    "url": "https://cido.diba.cat/oposicions/21716269",
    "borsa": true,
    "deadline": "2027-01-19",
+   "catalan": "A2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
+   "id": "22604812",
+   "title": "1 plaça de Peó de brigada",
+   "company": "Ajuntament del Bruc",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22604812",
+   "borsa": true,
+   "deadline": "2027-01-20",
    "catalan": "A2",
    "category": "Otras",
    "salaryMin": null,
