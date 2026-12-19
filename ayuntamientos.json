@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T11:23:53.381Z",
+ "updated": "2026-12-19T10:49:17.229Z",
  "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
  "stats": {
-  "total": 1797,
+  "total": 1838,
   "sampleKeys": [
    "id",
    "institucioDesenvolupat",
@@ -44,15 +44,15 @@
    "maxDataPublicacioDocument"
   ],
   "ambits": {
-   "Altres entitats públiques": 608,
-   "Municipis província de Barcelona i ens adscrits": 372,
+   "Altres entitats públiques": 612,
+   "Municipis província de Barcelona i ens adscrits": 373,
    "Municipis província de Lleida i ens adscrits": 46,
    "Diputacions i els seus ens adscrits": 30,
    "Municipis província de Tarragona i ens adscrits": 105,
    "Municipis província de Girona i ens adscrits": 57,
    "Consells comarcals i els seus ens adscrits": 69,
-   "Administració autonòmica": 410,
-   "Cossos de l'Administració de l'Estat": 92,
+   "Administració autonòmica": 417,
+   "Cossos de l'Administració de l'Estat": 121,
    "General": 8
   },
   "catalan": 69,
@@ -178,21 +178,6 @@
    "category": "Agente de Policía Local (C1)",
    "salaryMin": 24000,
    "salaryMax": 30000
-  },
-  {
-   "id": "22561340",
-   "title": "Borsa de treball de places de Conserge",
-   "company": "Ajuntament de Sant Sadurní d'Anoia",
-   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22561340",
-   "borsa": true,
-   "deadline": "2026-12-18",
-   "catalan": "B2",
-   "category": "Subalterno, conserje y servicios (AP)",
-   "salaryMin": 20164,
-   "salaryMax": 22720
   },
   {
    "id": "22620006",
@@ -523,36 +508,6 @@
    "category": "Subalterno, conserje y servicios (AP)",
    "salaryMin": 20164,
    "salaryMax": 22720
-  },
-  {
-   "id": "22561327",
-   "title": "Borsa de treball de places de Peó",
-   "company": "Ajuntament de Sant Sadurní d'Anoia",
-   "group": "Agrupacions professionals",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22561327",
-   "borsa": true,
-   "deadline": "2026-12-18",
-   "catalan": "A2",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
-  },
-  {
-   "id": "22561337",
-   "title": "Borsa de treball de places d'Oficial de diferents especialitats",
-   "company": "Ajuntament de Sant Sadurní d'Anoia",
-   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22561337",
-   "borsa": true,
-   "deadline": "2026-12-18",
-   "catalan": "B2",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
   },
   {
    "id": "22545401",
