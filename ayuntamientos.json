@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T10:52:50.115Z",
+ "updated": "2026-12-21T13:03:55.551Z",
  "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
  "stats": {
-  "total": 1838,
+  "total": 1770,
   "sampleKeys": [
    "id",
    "institucioDesenvolupat",
@@ -44,19 +44,19 @@
    "maxDataPublicacioDocument"
   ],
   "ambits": {
-   "Altres entitats públiques": 612,
-   "Municipis província de Barcelona i ens adscrits": 373,
-   "Municipis província de Lleida i ens adscrits": 46,
+   "Altres entitats públiques": 499,
+   "Municipis província de Barcelona i ens adscrits": 361,
+   "Municipis província de Lleida i ens adscrits": 45,
    "Diputacions i els seus ens adscrits": 30,
-   "Municipis província de Tarragona i ens adscrits": 105,
+   "Municipis província de Tarragona i ens adscrits": 104,
    "Municipis província de Girona i ens adscrits": 57,
-   "Consells comarcals i els seus ens adscrits": 69,
-   "Administració autonòmica": 417,
-   "Cossos de l'Administració de l'Estat": 121,
+   "Consells comarcals i els seus ens adscrits": 72,
+   "Administració autonòmica": 471,
+   "Cossos de l'Administració de l'Estat": 123,
    "General": 8
   },
-  "catalan": 69,
-  "reachable": 56
+  "catalan": 68,
+  "reachable": 55
  },
  "offers": [
   {
@@ -555,6 +555,21 @@
    "salaryMax": null
   },
   {
+   "id": "22689849",
+   "title": "Borsa de treball de places de Peó de brigada municipal",
+   "company": "Ajuntament de Soses",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22689849",
+   "borsa": true,
+   "deadline": "2026-12-28",
+   "catalan": "A2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
    "id": "22594706",
    "title": "1 plaça d'Encarregat de neteja",
    "company": "Ajuntament de Sabadell - Promoció Econòmica de Sabadell, SL",
@@ -615,6 +630,21 @@
    "salaryMax": null
   },
   {
+   "id": "22545315",
+   "title": "1 plaça de Monitor d'esports a l'Àrea d'Educació i Cohesió",
+   "company": "Ajuntament de Granollers",
+   "group": "C1 - Batxillerat, FP 2n grau, cicles formatius grau superior",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22545315",
+   "borsa": false,
+   "deadline": "2027-01-07",
+   "catalan": "B2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
    "id": "22673592",
    "title": "2 places d'Oficial 1a fuster",
    "company": "Ajuntament de Vilanova i la Geltrú",
@@ -625,6 +655,21 @@
    "borsa": true,
    "deadline": "2027-01-07",
    "catalan": "B2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
+   "id": "21038389",
+   "title": "3 places de Peó de la brigada municipal d'obres i serveis",
+   "company": "Ajuntament de Viladecavalls",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/21038389",
+   "borsa": true,
+   "deadline": "2027-01-10",
+   "catalan": "A2",
    "category": "Otras",
    "salaryMin": null,
    "salaryMax": null
@@ -773,21 +818,6 @@
    "published": null,
    "url": "https://cido.diba.cat/oposicions/18129487",
    "borsa": true,
-   "deadline": null,
-   "catalan": "B2",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
-  },
-  {
-   "id": "22545315",
-   "title": "1 plaça de Monitor d'esports a l'Àrea d'Educació i Cohesió",
-   "company": "Ajuntament de Granollers",
-   "group": "C1 - Batxillerat, FP 2n grau, cicles formatius grau superior",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22545315",
-   "borsa": false,
    "deadline": null,
    "catalan": "B2",
    "category": "Otras",
