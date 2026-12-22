@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T13:03:55.551Z",
+ "updated": "2026-12-22T12:44:58.960Z",
  "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
  "stats": {
-  "total": 1770,
+  "total": 1783,
   "sampleKeys": [
    "id",
    "institucioDesenvolupat",
@@ -44,15 +44,15 @@
    "maxDataPublicacioDocument"
   ],
   "ambits": {
-   "Altres entitats públiques": 499,
-   "Municipis província de Barcelona i ens adscrits": 361,
-   "Municipis província de Lleida i ens adscrits": 45,
+   "Altres entitats públiques": 511,
+   "Municipis província de Barcelona i ens adscrits": 355,
+   "Municipis província de Lleida i ens adscrits": 43,
    "Diputacions i els seus ens adscrits": 30,
-   "Municipis província de Tarragona i ens adscrits": 104,
-   "Municipis província de Girona i ens adscrits": 57,
-   "Consells comarcals i els seus ens adscrits": 72,
-   "Administració autonòmica": 471,
-   "Cossos de l'Administració de l'Estat": 123,
+   "Municipis província de Tarragona i ens adscrits": 105,
+   "Municipis província de Girona i ens adscrits": 58,
+   "Consells comarcals i els seus ens adscrits": 70,
+   "Administració autonòmica": 476,
+   "Cossos de l'Administració de l'Estat": 127,
    "General": 8
   },
   "catalan": 68,
@@ -73,21 +73,6 @@
    "category": "Administrativo / técnico auxiliar (C1)",
    "salaryMin": 24499,
    "salaryMax": 31588
-  },
-  {
-   "id": "22113581",
-   "title": "2 places d'Agent de la Policia Local",
-   "company": "Ajuntament d'Artés",
-   "group": "C1 - Batxillerat, FP 2n grau, cicles formatius grau superior",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22113581",
-   "borsa": true,
-   "deadline": "2026-12-21",
-   "catalan": "B2",
-   "category": "Agente de Policía Local (C1)",
-   "salaryMin": 24000,
-   "salaryMax": 30000
   },
   {
    "id": "21681843",
@@ -300,6 +285,21 @@
    "salaryMax": 22720
   },
   {
+   "id": "18743642",
+   "title": "2 places de Peó-conserge",
+   "company": "Ajuntament de Sant Celoni",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/18743642",
+   "borsa": false,
+   "deadline": "2027-01-22",
+   "catalan": "B1",
+   "category": "Subalterno, conserje y servicios (AP)",
+   "salaryMin": 20164,
+   "salaryMax": 22720
+  },
+  {
    "id": "15520833",
    "title": "1 plaça d'Operari qualificat neteja viària i instal·lacions",
    "company": "Ajuntament d'Aiguafreda",
@@ -325,21 +325,6 @@
    "borsa": true,
    "deadline": null,
    "catalan": "A2",
-   "category": "Subalterno, conserje y servicios (AP)",
-   "salaryMin": 20164,
-   "salaryMax": 22720
-  },
-  {
-   "id": "18743642",
-   "title": "2 places de Peó-conserge",
-   "company": "Ajuntament de Sant Celoni",
-   "group": "Agrupacions professionals",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/18743642",
-   "borsa": false,
-   "deadline": null,
-   "catalan": "B1",
    "category": "Subalterno, conserje y servicios (AP)",
    "salaryMin": 20164,
    "salaryMax": 22720
@@ -427,6 +412,21 @@
    "city": "",
    "published": null,
    "url": "https://cido.diba.cat/oposicions/19291004",
+   "borsa": true,
+   "deadline": null,
+   "catalan": "B1",
+   "category": "Subalterno, conserje y servicios (AP)",
+   "salaryMin": 20164,
+   "salaryMax": 22720
+  },
+  {
+   "id": "21039020",
+   "title": "3 places d'Oficial 2a de manteniment i consergeria d'instal·lacions esportives",
+   "company": "Ajuntament de Calella",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/21039020",
    "borsa": true,
    "deadline": null,
    "catalan": "B1",
