@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T12:23:08.064Z",
+ "updated": "2026-12-28T14:24:21.511Z",
  "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
  "stats": {
-  "total": 1881,
+  "total": 1896,
   "sampleKeys": [
    "id",
    "institucioDesenvolupat",
@@ -44,19 +44,19 @@
    "maxDataPublicacioDocument"
   ],
   "ambits": {
-   "Altres entitats públiques": 540,
-   "Municipis província de Barcelona i ens adscrits": 367,
-   "Municipis província de Lleida i ens adscrits": 45,
-   "Diputacions i els seus ens adscrits": 30,
-   "Municipis província de Tarragona i ens adscrits": 108,
-   "Municipis província de Girona i ens adscrits": 58,
-   "Consells comarcals i els seus ens adscrits": 66,
-   "Administració autonòmica": 521,
-   "Cossos de l'Administració de l'Estat": 138,
-   "General": 8
+   "Altres entitats públiques": 501,
+   "Municipis província de Barcelona i ens adscrits": 369,
+   "Municipis província de Lleida i ens adscrits": 55,
+   "Diputacions i els seus ens adscrits": 27,
+   "Municipis província de Tarragona i ens adscrits": 115,
+   "Municipis província de Girona i ens adscrits": 55,
+   "Consells comarcals i els seus ens adscrits": 65,
+   "Administració autonòmica": 561,
+   "Cossos de l'Administració de l'Estat": 139,
+   "General": 9
   },
-  "catalan": 73,
-  "reachable": 57
+  "catalan": 72,
+  "reachable": 56
  },
  "offers": [
   {
@@ -165,36 +165,6 @@
    "salaryMax": 30000
   },
   {
-   "id": "22632969",
-   "title": "Borsa de treball de places d'Operari de neteja",
-   "company": "Ajuntament de Fogars de la Selva",
-   "group": "Agrupacions professionals",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22632969",
-   "borsa": true,
-   "deadline": "2026-12-24",
-   "catalan": "A2",
-   "category": "Subalterno, conserje y servicios (AP)",
-   "salaryMin": 20164,
-   "salaryMax": 22720
-  },
-  {
-   "id": "22656134",
-   "title": "Borsa de treball de places d'Operari de neteja",
-   "company": "Ajuntament de Cervelló",
-   "group": "Agrupacions professionals",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22656134",
-   "borsa": true,
-   "deadline": "2026-12-24",
-   "catalan": "A2",
-   "category": "Subalterno, conserje y servicios (AP)",
-   "salaryMin": 20164,
-   "salaryMax": 22720
-  },
-  {
    "id": "16716846",
    "title": "2 places d'Operari de consergeria manteniment (CEM)",
    "company": "Ajuntament de la Roca del Vallès",
@@ -225,6 +195,21 @@
    "salaryMax": 22720
   },
   {
+   "id": "22714096",
+   "title": "2 places de Vigilant",
+   "company": "Ajuntament de Navarcles",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22714096",
+   "borsa": true,
+   "deadline": "2026-12-31",
+   "catalan": "B2",
+   "category": "Subalterno, conserje y servicios (AP)",
+   "salaryMin": 20164,
+   "salaryMax": 22720
+  },
+  {
    "id": "22563561",
    "title": "1 plaça d'Operari de neteja",
    "company": "Ajuntament de Sant Esteve de Palautordera",
@@ -232,6 +217,21 @@
    "city": "",
    "published": null,
    "url": "https://cido.diba.cat/oposicions/22563561",
+   "borsa": true,
+   "deadline": "2027-01-04",
+   "catalan": "A2",
+   "category": "Subalterno, conserje y servicios (AP)",
+   "salaryMin": 20164,
+   "salaryMax": 22720
+  },
+  {
+   "id": "22714614",
+   "title": "1 plaça de Conserge i peó de manteniment i serveis de brigada. Pla local d'ocupació 2026",
+   "company": "Ajuntament d'Òdena",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22714614",
    "borsa": true,
    "deadline": "2027-01-04",
    "catalan": "A2",
@@ -510,36 +510,6 @@
    "salaryMax": 22720
   },
   {
-   "id": "22545401",
-   "title": "Borsa de treball de places d'Auxiliar tècnic d'equipaments",
-   "company": "Ajuntament de Manresa",
-   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22545401",
-   "borsa": true,
-   "deadline": "2026-12-23",
-   "catalan": "B2",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
-  },
-  {
-   "id": "22656118",
-   "title": "1 plaça de Conductor de grua",
-   "company": "Ajuntament de Badalona - Ens de Gestió Urbanística, SA (ENGESTUR, SA)",
-   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22656118",
-   "borsa": false,
-   "deadline": "2026-12-24",
-   "catalan": "B1",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
-  },
-  {
    "id": "21818790",
    "title": "2 places d'Oficial lampista",
    "company": "Ajuntament de Vic - Xarxa de Serveis Urbans",
@@ -750,6 +720,36 @@
    "salaryMax": null
   },
   {
+   "id": "22715018",
+   "title": "5 places de Jardiner",
+   "company": "Ajuntament de Castelldefels - Jarfels, SA",
+   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22715018",
+   "borsa": true,
+   "deadline": "2027-01-22",
+   "catalan": "B1",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
+   "id": "22706041",
+   "title": "7 places d'Inspector d'estacionaments regulats - agent d'aparcament/gruista",
+   "company": "Ajuntament de Calella - Gestió Viària, SL",
+   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22706041",
+   "borsa": true,
+   "deadline": "2027-01-27",
+   "catalan": "B2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
    "id": "13039959",
    "title": "1 plaça d'Oficial tècnic",
    "company": "Ajuntament de Terrassa",
@@ -835,21 +835,6 @@
    "borsa": true,
    "deadline": null,
    "catalan": "B1",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
-  },
-  {
-   "id": "22706041",
-   "title": "7 places d'Inspector d'estacionaments regulats - agent d'aparcament/gruista",
-   "company": "Ajuntament de Calella - Gestió Viària, SL",
-   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22706041",
-   "borsa": true,
-   "deadline": null,
-   "catalan": "B2",
    "category": "Otras",
    "salaryMin": null,
    "salaryMax": null
