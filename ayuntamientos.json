@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T14:24:21.511Z",
+ "updated": "2026-12-29T13:36:11.103Z",
  "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
  "stats": {
-  "total": 1896,
+  "total": 1730,
   "sampleKeys": [
    "id",
    "institucioDesenvolupat",
@@ -44,19 +44,19 @@
    "maxDataPublicacioDocument"
   ],
   "ambits": {
-   "Altres entitats públiques": 501,
-   "Municipis província de Barcelona i ens adscrits": 369,
+   "Altres entitats públiques": 480,
+   "Municipis província de Barcelona i ens adscrits": 366,
    "Municipis província de Lleida i ens adscrits": 55,
-   "Diputacions i els seus ens adscrits": 27,
-   "Municipis província de Tarragona i ens adscrits": 115,
-   "Municipis província de Girona i ens adscrits": 55,
-   "Consells comarcals i els seus ens adscrits": 65,
-   "Administració autonòmica": 561,
-   "Cossos de l'Administració de l'Estat": 139,
-   "General": 9
+   "Diputacions i els seus ens adscrits": 22,
+   "Municipis província de Tarragona i ens adscrits": 114,
+   "Municipis província de Girona i ens adscrits": 53,
+   "Consells comarcals i els seus ens adscrits": 67,
+   "Administració autonòmica": 415,
+   "Cossos de l'Administració de l'Estat": 148,
+   "General": 10
   },
-  "catalan": 72,
-  "reachable": 56
+  "catalan": 74,
+  "reachable": 58
  },
  "offers": [
   {
@@ -240,16 +240,16 @@
    "salaryMax": 22720
   },
   {
-   "id": "18040716",
-   "title": "1 plaça d'Ordenança al Departament de Programes Territorials de Cultura",
-   "company": "Ajuntament de Badalona",
+   "id": "22728777",
+   "title": "Borsa de treball de places d'Operari polivalent",
+   "company": "Ajuntament de Cervelló",
    "group": "Agrupacions professionals",
    "city": "",
    "published": null,
-   "url": "https://cido.diba.cat/oposicions/18040716",
+   "url": "https://cido.diba.cat/oposicions/22728777",
    "borsa": true,
-   "deadline": "2027-01-07",
-   "catalan": "B2",
+   "deadline": "2027-01-08",
+   "catalan": "A2",
    "category": "Subalterno, conserje y servicios (AP)",
    "salaryMin": 20164,
    "salaryMax": 22720
@@ -300,6 +300,36 @@
    "salaryMax": 22720
   },
   {
+   "id": "22729902",
+   "title": "1 plaça d'Operari de la brigada municipal",
+   "company": "Ajuntament de Santa Maria d'Oló",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22729902",
+   "borsa": true,
+   "deadline": "2027-01-14",
+   "catalan": "A2",
+   "category": "Subalterno, conserje y servicios (AP)",
+   "salaryMin": 20164,
+   "salaryMax": 22720
+  },
+  {
+   "id": "18040716",
+   "title": "1 plaça d'Ordenança al Departament de Programes Territorials de Cultura",
+   "company": "Ajuntament de Badalona",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": "2026-12-07",
+   "url": "https://cido.diba.cat/oposicions/18040716",
+   "borsa": true,
+   "deadline": "2027-01-18",
+   "catalan": "B2",
+   "category": "Subalterno, conserje y servicios (AP)",
+   "salaryMin": 20164,
+   "salaryMax": 22720
+  },
+  {
    "id": "18743642",
    "title": "2 places de Peó-conserge",
    "company": "Ajuntament de Sant Celoni",
@@ -310,6 +340,21 @@
    "borsa": false,
    "deadline": "2027-01-22",
    "catalan": "B1",
+   "category": "Subalterno, conserje y servicios (AP)",
+   "salaryMin": 20164,
+   "salaryMax": 22720
+  },
+  {
+   "id": "20864534",
+   "title": "6 places de Conserge",
+   "company": "Ajuntament del Prat de Llobregat",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/20864534",
+   "borsa": true,
+   "deadline": "2027-01-28",
+   "catalan": "B2",
    "category": "Subalterno, conserje y servicios (AP)",
    "salaryMin": 20164,
    "salaryMax": 22720
@@ -435,21 +480,6 @@
    "salaryMax": 22720
   },
   {
-   "id": "20864534",
-   "title": "6 places de Conserge",
-   "company": "Ajuntament del Prat de Llobregat",
-   "group": "Agrupacions professionals",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/20864534",
-   "borsa": true,
-   "deadline": null,
-   "catalan": "B2",
-   "category": "Subalterno, conserje y servicios (AP)",
-   "salaryMin": 20164,
-   "salaryMax": 22720
-  },
-  {
    "id": "21039020",
    "title": "3 places d'Oficial 2a de manteniment i consergeria d'instal·lacions esportives",
    "company": "Ajuntament de Calella",
@@ -508,36 +538,6 @@
    "category": "Subalterno, conserje y servicios (AP)",
    "salaryMin": 20164,
    "salaryMax": 22720
-  },
-  {
-   "id": "21818790",
-   "title": "2 places d'Oficial lampista",
-   "company": "Ajuntament de Vic - Xarxa de Serveis Urbans",
-   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/21818790",
-   "borsa": true,
-   "deadline": "2026-12-28",
-   "catalan": "B1",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
-  },
-  {
-   "id": "22689849",
-   "title": "Borsa de treball de places de Peó de brigada municipal",
-   "company": "Ajuntament de Soses",
-   "group": "Agrupacions professionals",
-   "city": "",
-   "published": null,
-   "url": "https://cido.diba.cat/oposicions/22689849",
-   "borsa": true,
-   "deadline": "2026-12-28",
-   "catalan": "A2",
-   "category": "Otras",
-   "salaryMin": null,
-   "salaryMax": null
   },
   {
    "id": "22594706",
@@ -630,6 +630,21 @@
    "salaryMax": null
   },
   {
+   "id": "22729979",
+   "title": "Borsa de treball de places de Personal d'ofici qualificat (oficial 2a -Lampista)",
+   "company": "Ajuntament de Vilanova del Vallès",
+   "group": "C2 - ESO, graduat escolar, FP 1r grau, cicles formatius grau mitjà",
+   "city": "",
+   "published": null,
+   "url": "https://cido.diba.cat/oposicions/22729979",
+   "borsa": true,
+   "deadline": "2027-01-07",
+   "catalan": "B2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
    "id": "21038389",
    "title": "3 places de Peó de la brigada municipal d'obres i serveis",
    "company": "Ajuntament de Viladecavalls",
@@ -640,6 +655,21 @@
    "borsa": true,
    "deadline": "2027-01-10",
    "catalan": "A2",
+   "category": "Otras",
+   "salaryMin": null,
+   "salaryMax": null
+  },
+  {
+   "id": "22730733",
+   "title": "1 plaça d'Encarregat d'obra",
+   "company": "Ajuntament de Badalona - Ens de Gestió Urbanística, SA (ENGESTUR, SA)",
+   "group": "Agrupacions professionals",
+   "city": "",
+   "published": "2026-12-28",
+   "url": "https://cido.diba.cat/oposicions/22730733",
+   "borsa": false,
+   "deadline": "2027-01-11",
+   "catalan": "B1",
    "category": "Otras",
    "salaryMin": null,
    "salaryMax": null
